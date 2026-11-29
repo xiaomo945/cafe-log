@@ -4,8 +4,8 @@
  * 页面一律从这里读数字，不再硬编码——脚本换数，全站跟着变。
  */
 export const stats = {
-  "asOf": "2026-11-29",
-  "days": 202,
+  "asOf": "2026-11-30",
+  "days": 203,
   "projects": 31,
   "repos": 31,
   "commits": 2167,
