@@ -12,8 +12,8 @@
 - **Gumroad 海外数字工具包（4/4 已公开发售 `$9–$19` · [套件总览](https://tryouraitools.com/kit/))**：
   - [Solo Founder Agent Ops Vault ($19)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Etsy + KDP Seller Launch Kit ($19)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Solo Founder Rules Pack ($9)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Kids Habit & Coloring Vault ($9)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)
 - **免费浏览器合规体检 & 开发者站群（`useaitools.me` / `useaitools.cn`）**：
-  - **#21 EAA WCAG 2.2 + 2027 US AI Chatbot**：[合规自检台](https://useaitools.me/tools/eaa-wcag-accessibility-checker/)（[B2B 补丁包 `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance)） · **#22 EU XRechnung 3.0 / EN 16931**：[电子发票 XML 校验](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/)
-  - **#18 EU GPSR**：[合规标签生成器](https://useaitools.me/tools/eu-gpsr-label-generator/) · **#19 AI Act Article 50**：[图片溯源体检](https://useaiimage.com/article-50-ai-provenance/) · [PromptPort](https://useaitools.me/promptport/) · [六盾企业对公工具官网 `useaitools.cn`](https://useaitools.cn/)
+  - **#21 EAA WCAG 2.2 + 2027 US AI Chatbot**：[合规自检台](https://useaitools.me/tools/eaa-wcag-accessibility-checker/)（[B2B `$49` 补丁包](https://www.creem.io/product/prod_5MGIC4tr37F8UicjaXZNRg) · [定制清单](https://custom.useaitools.net/pricing/#b2b-compliance)） · **#22 EU XRechnung 3.0 / EN 16931**：[XML 校验](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/)（[Batch `$19`](https://www.creem.io/product/prod_2xOPgTvHQBB6O3Y2VA1qz)）
+  - **#23 EU PPWR Packaging & 27 国 EPR BOM**：[包装材料与费率估算器](https://useaitools.me/tools/eu-ppwr-packaging-epr-calculator/)（[Seller Pro `$19`](https://www.creem.io/product/prod_2LkSx9q8QS7YBafa070BkU)） · **#18 EU GPSR**：[合规标签生成器](https://useaitools.me/tools/eu-gpsr-label-generator/) · **#19 AI Act Article 50**：[图片溯源体检](https://useaiimage.com/article-50-ai-provenance/) · [PromptPort](https://useaitools.me/promptport/) · [六盾官网 `useaitools.cn`](https://useaitools.cn/)
 
 ## 站点内容
 
