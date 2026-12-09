@@ -4,6 +4,17 @@
 
 不是技术博客——是一个「普通人每天拱一点」的实验档案：今天做了什么、砸了多少钱、收入到账了没有，全部摊开。
 
+## 🌐 已公开发布产品与付费工具矩阵（Live Stores & Free Compliance Tools）
+
+- **Chrome Web Store 已公开上架双扩展**：
+  - **[PodProfit & Resize Guard (#1)](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline](https://tryouraitools.com/)) — Etsy POD 真实净利算尺 + 300-DPI PNG 无损缩放 + 商标风险扫描
+  - **[KDP Preflight & Bleed Auto-Fixer (#2)](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web GUI](https://kdp.useaitools.net/)) — Amazon KDP 内页出血/装订线自动修复 + 300-DPI 书脊算尺（`$7.99/mo` / `$29` 终身）
+- **Gumroad 海外数字工具包（4/4 已公开发售 `$9–$19` · [套件总览](https://tryouraitools.com/kit/))**：
+  - [Solo Founder Agent Ops Vault ($19)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Etsy + KDP Seller Launch Kit ($19)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Solo Founder Rules Pack ($9)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Kids Habit & Coloring Vault ($9)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)
+- **免费浏览器合规体检 & 开发者站群（`useaitools.me` / `useaitools.cn`）**：
+  - **#21 EAA WCAG 2.2 + 2027 US AI Chatbot**：[合规自检台](https://useaitools.me/tools/eaa-wcag-accessibility-checker/)（[B2B 补丁包 `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance)） · **#22 EU XRechnung 3.0 / EN 16931**：[电子发票 XML 校验](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/)
+  - **#18 EU GPSR**：[合规标签生成器](https://useaitools.me/tools/eu-gpsr-label-generator/) · **#19 AI Act Article 50**：[图片溯源体检](https://useaiimage.com/article-50-ai-provenance/) · [PromptPort](https://useaitools.me/promptport/) · [六盾企业对公工具官网 `useaitools.cn`](https://useaitools.cn/)
+
 ## 站点内容
 
 | 页面 | 内容 |
