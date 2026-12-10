@@ -518,6 +518,25 @@ def fetch_repo_commits(full, since_iso):
     return out
 
 
+def sanitize_mdx_line(text: str) -> str:
+    """Escape bare <, >, {, } outside inline code spans and balance truncated backticks for MDX."""
+    if text.count("`") % 2 == 1:
+        if text.endswith("…"):
+            text = text[:-1] + "`…"
+        else:
+            text = text + "`"
+    parts = re.split(r"(`+[^`]+`+)", text)
+    out = []
+    for idx, part in enumerate(parts):
+        if idx % 2 == 1:
+            out.append(part)
+        else:
+            part = part.replace("`", "\`")
+            part = re.sub(r"(?<!\\)([<>{}])", r"\\\1", part)
+            out.append(part)
+    return "".join(out)
+
+
 def write_diary(workdir, repos, state, stats, today):
     """生成/覆盖当日流水账。返回 (是否写了, 窗口内提交总数)。"""
     now = now_tz()
@@ -583,7 +602,7 @@ def write_diary(workdir, repos, state, stats, today):
     for name, msgs in sections:
         if msgs:
             lines.append(f"**{name}**（+{len(msgs)}）")
-            lines += [f"- {m}" for m in msgs]
+            lines += [f"- {sanitize_mdx_line(m)}" for m in msgs]
         else:
             lines.append(f"**{name}**（有推送，无新提交）")
         lines.append("")
