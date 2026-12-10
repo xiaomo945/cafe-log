@@ -36,7 +36,7 @@
 ## 部署信息
 
 ```
-Cloudflare Account ID : 22b57986d4c786f3a92f2e9652a6c986
+Cloudflare Account ID : <CLOUDFLARE_ACCOUNT_ID>
 Pages 项目名          : cafeaitools
 Pages 地址            : cafeaitools.pages.dev
 GitHub 仓库           : xiaomo945/cafe-log

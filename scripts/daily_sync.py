@@ -518,7 +518,20 @@ def fetch_repo_commits(full, since_iso):
     return out
 
 
+def redact_sensitive_text(text: str) -> str:
+    """Permanent firewall: strip AppIDs, tokens, hex keys, emails, and local paths from commit logs before writing public MDX."""
+    text = re.sub(r"\bwx[0-9a-fA-F]{16}\b", "wx***", text)
+    text = re.sub(r"\b(?:sk|pk|rk|ghp|gho|ghu|ghs|ghr|github_pat|xoxb|xoxp|AKIA)[-_]?[A-Za-z0-9_\-]{12,}\b", "[token-redacted]", text, flags=re.I)
+    text = re.sub(r"\beyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}(?:\.[A-Za-z0-9_-]+)?\b", "[jwt-redacted]", text)
+    text = re.sub(r"\b[0-9a-fA-F]{32,64}\b", "[hex-redacted]", text)
+    text = re.sub(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", "[email-redacted]", text)
+    text = re.sub(r"\b[CDE]:\\[A-Za-z0-9_\\.\-]+", "[path-redacted]", text, flags=re.I)
+    text = re.sub(r"((?:appsecret|secret|password|passwd|api[_-]?key|access[_-]?token)\s*[:=]\s*)\S+", r"\1[redacted]", text, flags=re.I)
+    return text
+
+
 def sanitize_mdx_line(text: str) -> str:
+    text = redact_sensitive_text(text)
     """Escape bare <, >, {, } outside inline code spans and balance truncated backticks for MDX."""
     if text.count("`") % 2 == 1:
         if text.endswith("…"):
