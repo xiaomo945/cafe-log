@@ -1,33 +1,93 @@
 {
-  "last_run": "2026-12-23T01:27:11.649996+08:00",
+  "last_run": "2026-12-24T01:05:41.352533+08:00",
   "repos": {
-    "mcp-security-token-auditor": {
-      "pushed_at": "2026-12-22T12:29:53Z",
-      "commits": 8
+    "pack-defense-eclipse-forge": {
+      "pushed_at": "2026-12-23T16:49:23Z",
+      "commits": 46
     },
-    "ai-slopsquat-osv-license-guard-mcp": {
-      "pushed_at": "2026-12-22T12:29:50Z",
-      "commits": 7
-    },
-    "openapi-mcp-optimizer": {
-      "pushed_at": "2026-12-21T20:38:08Z",
-      "commits": 9
+    "vibeship-guard-mcp": {
+      "pushed_at": "2026-12-23T14:55:18Z",
+      "commits": 4
     },
     "us-compliance-validator-mcp": {
-      "pushed_at": "2026-12-21T20:37:56Z",
+      "pushed_at": "2026-12-23T14:55:06Z",
+      "commits": 22
+    },
+    "mcp-security-token-auditor": {
+      "pushed_at": "2026-12-23T14:54:58Z",
+      "commits": 14
+    },
+    "ai-slopsquat-osv-license-guard-mcp": {
+      "pushed_at": "2026-12-23T14:54:44Z",
       "commits": 15
     },
-    "cafe-log": {
-      "pushed_at": "2026-12-21T19:42:55Z",
-      "commits": null
-    },
-    "useaitools-me-static": {
-      "pushed_at": "2026-12-21T09:23:17Z",
+    "b2b-saas-pricing-llms-txt-dataset": {
+      "pushed_at": "2026-12-23T14:54:36Z",
       "commits": 2
     },
-    "pack-defense-eclipse-forge": {
-      "pushed_at": "2026-12-21T05:50:26Z",
-      "commits": 45
+    "b2b-einvoice-compliance-api-sdk": {
+      "pushed_at": "2026-12-23T14:54:28Z",
+      "commits": 4
+    },
+    "xiaomo945": {
+      "pushed_at": "2026-12-23T11:01:49Z",
+      "commits": 20
+    },
+    "eaa-wcag-source-linter": {
+      "pushed_at": "2026-12-23T05:44:15Z",
+      "commits": 9
+    },
+    "kdp-preflight-mcp": {
+      "pushed_at": "2026-12-23T04:29:20Z",
+      "commits": 19
+    },
+    "overseas-pod-ext": {
+      "pushed_at": "2026-12-22T21:27:27Z",
+      "commits": 4
+    },
+    "useaitools-me-static": {
+      "pushed_at": "2026-12-22T21:27:23Z",
+      "commits": 26
+    },
+    "hippo-ops": {
+      "pushed_at": "2026-12-22T19:23:02Z",
+      "commits": 3
+    },
+    "hippo-hq": {
+      "pushed_at": "2026-12-22T19:11:37Z",
+      "commits": 14
+    },
+    "kdp-preflight": {
+      "pushed_at": "2026-12-22T19:11:34Z",
+      "commits": 2
+    },
+    "shopify-customizer-demo": {
+      "pushed_at": "2026-12-22T19:11:31Z",
+      "commits": 2
+    },
+    "web-overseas-arcade": {
+      "pushed_at": "2026-12-22T19:11:28Z",
+      "commits": 3
+    },
+    "kdp-geo-micro-api": {
+      "pushed_at": "2026-12-22T19:11:23Z",
+      "commits": 18
+    },
+    "openapi-mcp-optimizer": {
+      "pushed_at": "2026-12-22T18:59:20Z",
+      "commits": 13
+    },
+    "edge-storefront-wcag-scripttag-auditor": {
+      "pushed_at": "2026-12-22T18:59:14Z",
+      "commits": 14
+    },
+    "shopify-xrechnung-scripttag-app": {
+      "pushed_at": "2026-12-22T18:59:11Z",
+      "commits": 13
+    },
+    "cafe-log": {
+      "pushed_at": "2026-12-22T17:27:15Z",
+      "commits": null
     },
     "kdp-spine-calculator": {
       "pushed_at": "2026-12-20T18:11:43Z",
@@ -41,33 +101,13 @@
       "pushed_at": "2026-12-20T18:09:11Z",
       "commits": 6
     },
-    "overseas-pod-ext": {
-      "pushed_at": "2026-12-20T15:09:38Z",
-      "commits": 2
-    },
-    "hippo-ops": {
-      "pushed_at": "2026-12-20T07:54:09Z",
-      "commits": 2
-    },
     "eu-dora-roi-xbrl-csv-validator-mcp": {
       "pushed_at": "2026-12-20T04:33:42Z",
       "commits": 7
     },
-    "shopify-xrechnung-scripttag-app": {
-      "pushed_at": "2026-12-20T04:17:46Z",
-      "commits": 7
-    },
-    "edge-storefront-wcag-scripttag-auditor": {
-      "pushed_at": "2026-12-20T04:05:17Z",
-      "commits": 9
-    },
     "eu-trade-preflight-api": {
       "pushed_at": "2026-12-20T03:56:16Z",
       "commits": 12
-    },
-    "kdp-geo-micro-api": {
-      "pushed_at": "2026-12-20T03:00:15Z",
-      "commits": 17
     },
     "openapi-mcp-minifier-ide": {
       "pushed_at": "2026-12-19T07:35:59Z",
@@ -81,14 +121,6 @@
       "pushed_at": "2026-12-18T16:46:20Z",
       "commits": 916
     },
-    "xiaomo945": {
-      "pushed_at": "2026-12-18T12:01:09Z",
-      "commits": 14
-    },
-    "hippo-hq": {
-      "pushed_at": "2026-12-18T05:44:34Z",
-      "commits": 13
-    },
     "hippo-bridge": {
       "pushed_at": "2026-12-18T04:27:05Z",
       "commits": 10
@@ -101,10 +133,6 @@
       "pushed_at": "2026-12-18T02:29:04Z",
       "commits": 6
     },
-    "kdp-preflight-mcp": {
-      "pushed_at": "2026-12-18T01:05:17Z",
-      "commits": 18
-    },
     "actions-cicd-security-cost-mcp": {
       "pushed_at": "2026-12-18T01:04:32Z",
       "commits": 4
@@ -112,14 +140,6 @@
     "supabase-postgres-rls-linter-mcp": {
       "pushed_at": "2026-12-18T01:04:29Z",
       "commits": 4
-    },
-    "vibeship-guard-mcp": {
-      "pushed_at": "2026-12-18T01:04:19Z",
-      "commits": 3
-    },
-    "eaa-wcag-source-linter": {
-      "pushed_at": "2026-12-18T01:04:06Z",
-      "commits": 3
     },
     "eu-data-act-portability-mcp": {
       "pushed_at": "2026-12-17T23:59:30Z",
@@ -151,58 +171,6 @@
     },
     "1099k-payout-reconciler": {
       "pushed_at": "2026-12-16T19:21:24Z",
-      "commits": 1
-    },
-    "coredigger-strata-rush": {
-      "pushed_at": "2026-12-16T19:12:03Z",
-      "commits": 1
-    },
-    "sunlit-mart-tycoon": {
-      "pushed_at": "2026-12-16T19:11:53Z",
-      "commits": 1
-    },
-    "logic-sweep-daily": {
-      "pushed_at": "2026-12-16T19:11:44Z",
-      "commits": 1
-    },
-    "construction-photo-report": {
-      "pushed_at": "2026-12-16T18:43:36Z",
-      "commits": 3
-    },
-    "bates-exhibit-binder": {
-      "pushed_at": "2026-12-16T18:43:33Z",
-      "commits": 3
-    },
-    "msg-mbox-pdf": {
-      "pushed_at": "2026-12-16T18:38:58Z",
-      "commits": 2
-    },
-    "bank-statement-csv": {
-      "pushed_at": "2026-12-16T18:38:50Z",
-      "commits": 2
-    },
-    "mbti-personality-test": {
-      "pushed_at": "2026-12-16T17:58:01Z",
-      "commits": 1
-    },
-    "neon-drift-king": {
-      "pushed_at": "2026-12-16T17:42:46Z",
-      "commits": 2
-    },
-    "rivalpulse": {
-      "pushed_at": "2026-12-16T13:58:38Z",
-      "commits": 1
-    },
-    "labelsheet-local": {
-      "pushed_at": "2026-12-16T13:50:57Z",
-      "commits": 1
-    },
-    "redlinevault-local": {
-      "pushed_at": "2026-12-16T13:44:40Z",
-      "commits": 1
-    },
-    "stepsnap-sop-local": {
-      "pushed_at": "2026-12-16T13:36:21Z",
       "commits": 1
     }
   }

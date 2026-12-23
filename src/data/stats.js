@@ -4,13 +4,13 @@
  * 页面一律从这里读数字，不再硬编码——脚本换数，全站跟着变。
  */
 export const stats = {
-  "asOf": "2026-12-23",
-  "days": 226,
-  "projects": 151,
-  "repos": 51,
-  "commits": 3200,
+  "asOf": "2026-12-24",
+  "days": 227,
+  "projects": 153,
+  "repos": 43,
+  "commits": 3289,
   "commitBucket": "3200+",
   "cost": 438.0,
   "income": 0,
-  "online": 26
+  "online": 28
 };
