@@ -1,81 +1,213 @@
 {
-  "last_run": "2026-12-26T01:08:21.224197+08:00",
+  "last_run": "2026-12-27T00:07:02.012091+08:00",
   "repos": {
-    "useaitools-me": {
-      "pushed_at": "2026-12-25T06:26:14Z",
-      "commits": 917
+    "b2b-einvoice-compliance-api-sdk": {
+      "pushed_at": "2026-12-26T15:32:15Z",
+      "commits": 20
+    },
+    "kdp-geo-micro-api": {
+      "pushed_at": "2026-12-26T15:31:10Z",
+      "commits": 33
+    },
+    "useaitools-me-static": {
+      "pushed_at": "2026-12-26T15:12:42Z",
+      "commits": 65
+    },
+    "ai-seo-llms-txt-geo-auditor": {
+      "pushed_at": "2026-12-26T14:54:19Z",
+      "commits": 6
     },
     "xiaomo945": {
-      "pushed_at": "2026-12-25T06:26:06Z",
-      "commits": 29
+      "pushed_at": "2026-12-26T13:34:20Z",
+      "commits": 50
     },
-    "pack-defense-eclipse-forge": {
-      "pushed_at": "2026-12-25T05:50:25Z",
-      "commits": 48
+    "eaa-wcag-source-linter": {
+      "pushed_at": "2026-12-26T13:34:18Z",
+      "commits": 17
+    },
+    "ccpa-admt-ai-privacy-manifest-auditor": {
+      "pushed_at": "2026-12-26T13:34:17Z",
+      "commits": 8
+    },
+    "us-compliance-validator-mcp": {
+      "pushed_at": "2026-12-26T13:34:15Z",
+      "commits": 36
+    },
+    "mcp-security-token-auditor": {
+      "pushed_at": "2026-12-26T13:34:13Z",
+      "commits": 19
+    },
+    "eu-trade-preflight-api": {
+      "pushed_at": "2026-12-26T13:32:08Z",
+      "commits": 22
+    },
+    "useaitools-me": {
+      "pushed_at": "2026-12-26T13:31:40Z",
+      "commits": 928
     },
     "useaitools-llms-txt-geo": {
-      "pushed_at": "2026-12-25T03:13:41Z",
-      "commits": 21
+      "pushed_at": "2026-12-26T13:31:38Z",
+      "commits": 42
     },
-    "cozy-arcade-ui-asmr-sfx-vfx-sample": {
-      "pushed_at": "2026-12-25T02:15:22Z",
-      "commits": 0
+    "ai-slopsquat-osv-license-guard-mcp": {
+      "pushed_at": "2026-12-26T13:25:15Z",
+      "commits": 19
     },
     "figma-eaa-wcag-guard": {
-      "pushed_at": "2026-12-24T18:44:56Z",
-      "commits": 0
+      "pushed_at": "2026-12-26T13:24:36Z",
+      "commits": 4
+    },
+    "mcp-schema-token-tax-dataset-2027": {
+      "pushed_at": "2026-12-26T12:58:25Z",
+      "commits": 11
+    },
+    "ai-slopsquat-mcp-guard": {
+      "pushed_at": "2026-12-26T12:58:23Z",
+      "commits": 14
+    },
+    "ai-coding-token-burn-meter": {
+      "pushed_at": "2026-12-26T12:33:34Z",
+      "commits": 4
+    },
+    "ai-env-context-firewall": {
+      "pushed_at": "2026-12-26T12:33:23Z",
+      "commits": 1
+    },
+    "google-workspace-mcp-2027-migrator": {
+      "pushed_at": "2026-12-26T12:33:11Z",
+      "commits": 3
     },
     "saas-pricing-ai-credit-monitor-mcp": {
-      "pushed_at": "2026-12-24T17:07:44Z",
+      "pushed_at": "2026-12-26T12:32:54Z",
+      "commits": 3
+    },
+    "en16931-invoice-templates-dataset-2027": {
+      "pushed_at": "2026-12-26T12:22:40Z",
+      "commits": 5
+    },
+    "shopify-xrechnung-scripttag-app": {
+      "pushed_at": "2026-12-26T12:22:37Z",
+      "commits": 20
+    },
+    "well-known-security-a2a-dataset-2027": {
+      "pushed_at": "2026-12-26T12:22:30Z",
+      "commits": 5
+    },
+    "ai-searchbot-robots-txt-dataset-2027": {
+      "pushed_at": "2026-12-26T12:22:28Z",
+      "commits": 5
+    },
+    "devlog": {
+      "pushed_at": "2026-12-26T12:22:26Z",
+      "commits": 18
+    },
+    "ai-startup-geo-readiness-dataset-2027": {
+      "pushed_at": "2026-12-26T12:22:24Z",
+      "commits": 4
+    },
+    "hippo-warrior-demo": {
+      "pushed_at": "2026-12-26T12:15:42Z",
+      "commits": 6
+    },
+    "pack-defense-eclipse-forge": {
+      "pushed_at": "2026-12-26T12:08:25Z",
+      "commits": 57
+    },
+    "pci-dss-4-script-sri-auditor": {
+      "pushed_at": "2026-12-26T11:56:44Z",
+      "commits": 6
+    },
+    "wcag22-eaa-gpc-compliance-linter": {
+      "pushed_at": "2026-12-26T11:37:17Z",
+      "commits": 3
+    },
+    "jetbrains-ccpa-admt-ai-privacy-manifest-auditor": {
+      "pushed_at": "2026-12-26T11:25:19Z",
+      "commits": 0
+    },
+    "jetbrains-google-workspace-mcp-2027-migrator": {
+      "pushed_at": "2026-12-26T11:25:10Z",
+      "commits": 0
+    },
+    "eu-einvoice-xml-validator": {
+      "pushed_at": "2026-12-26T11:18:08Z",
+      "commits": 1
+    },
+    "mcp-token-cost-schema-linter": {
+      "pushed_at": "2026-12-26T11:17:56Z",
+      "commits": 1
+    },
+    "jetbrains-ai-slopsquat-mcp-guard": {
+      "pushed_at": "2026-12-26T10:29:16Z",
+      "commits": 2
+    },
+    "jetbrains-geo-llms-txt-auditor": {
+      "pushed_at": "2026-12-26T10:29:06Z",
+      "commits": 0
+    },
+    "jetbrains-ai-coding-token-burn-meter": {
+      "pushed_at": "2026-12-26T10:27:43Z",
+      "commits": 0
+    },
+    "jetbrains-wcag22-eaa-gpc-compliance-linter": {
+      "pushed_at": "2026-12-26T10:27:34Z",
+      "commits": 0
+    },
+    "b2b-saas-pricing-llms-txt-dataset": {
+      "pushed_at": "2026-12-26T10:26:38Z",
+      "commits": 7
+    },
+    "jetbrains-pci-dss-4-script-sri-auditor": {
+      "pushed_at": "2026-12-26T10:10:39Z",
+      "commits": 1
+    },
+    "jetbrains-ai-env-context-firewall": {
+      "pushed_at": "2026-12-26T10:10:34Z",
+      "commits": 1
+    },
+    "llms-txt-geo-audit-cli": {
+      "pushed_at": "2026-12-26T10:09:00Z",
+      "commits": 0
+    },
+    "jetbrains-mcp-token-cost-schema-linter": {
+      "pushed_at": "2026-12-26T09:25:11Z",
+      "commits": 2
+    },
+    "jetbrains-eu-einvoice-xml-validator": {
+      "pushed_at": "2026-12-26T08:28:09Z",
+      "commits": 1
+    },
+    "openapi-mcp-minifier-ide": {
+      "pushed_at": "2026-12-26T07:33:35Z",
+      "commits": 4
+    },
+    "openapi-mcp-optimizer": {
+      "pushed_at": "2026-12-26T07:33:26Z",
+      "commits": 14
+    },
+    "xrechnung-zugferd-en16931-cli": {
+      "pushed_at": "2026-12-26T05:46:53Z",
+      "commits": 0
+    },
+    "vibeship-guard-mcp": {
+      "pushed_at": "2026-12-25T22:03:09Z",
+      "commits": 7
+    },
+    "cozy-arcade-ui-asmr-sfx-vfx-sample": {
+      "pushed_at": "2026-12-25T22:02:43Z",
       "commits": 0
     },
     "ce30-chargeback-evidence-builder": {
-      "pushed_at": "2026-12-24T17:07:14Z",
-      "commits": 0
-    },
-    "ai-slopsquat-mcp-guard": {
-      "pushed_at": "2026-12-24T17:07:00Z",
-      "commits": 0
+      "pushed_at": "2026-12-25T19:08:50Z",
+      "commits": 2
     },
     "cafe-log": {
-      "pushed_at": "2026-12-24T17:06:04Z",
+      "pushed_at": "2026-12-25T17:08:25Z",
       "commits": null
-    },
-    "us-compliance-validator-mcp": {
-      "pushed_at": "2026-12-24T11:21:10Z",
-      "commits": 24
-    },
-    "b2b-saas-pricing-llms-txt-dataset": {
-      "pushed_at": "2026-12-24T11:15:25Z",
-      "commits": 3
-    },
-    "b2b-einvoice-compliance-api-sdk": {
-      "pushed_at": "2026-12-24T11:15:21Z",
-      "commits": 6
-    },
-    "shopify-xrechnung-scripttag-app": {
-      "pushed_at": "2026-12-24T08:59:09Z",
-      "commits": 14
     },
     "edge-storefront-wcag-scripttag-auditor": {
       "pushed_at": "2026-12-24T01:49:23Z",
       "commits": 16
-    },
-    "vibeship-guard-mcp": {
-      "pushed_at": "2026-12-23T14:55:18Z",
-      "commits": 4
-    },
-    "mcp-security-token-auditor": {
-      "pushed_at": "2026-12-23T14:54:58Z",
-      "commits": 14
-    },
-    "ai-slopsquat-osv-license-guard-mcp": {
-      "pushed_at": "2026-12-23T14:54:44Z",
-      "commits": 15
-    },
-    "eaa-wcag-source-linter": {
-      "pushed_at": "2026-12-23T05:44:15Z",
-      "commits": 9
     },
     "kdp-preflight-mcp": {
       "pushed_at": "2026-12-23T04:29:20Z",
@@ -84,10 +216,6 @@
     "overseas-pod-ext": {
       "pushed_at": "2026-12-22T21:27:27Z",
       "commits": 4
-    },
-    "useaitools-me-static": {
-      "pushed_at": "2026-12-22T21:27:23Z",
-      "commits": 26
     },
     "hippo-ops": {
       "pushed_at": "2026-12-22T19:23:02Z",
@@ -108,86 +236,6 @@
     "web-overseas-arcade": {
       "pushed_at": "2026-12-22T19:11:28Z",
       "commits": 3
-    },
-    "kdp-geo-micro-api": {
-      "pushed_at": "2026-12-22T19:11:23Z",
-      "commits": 18
-    },
-    "openapi-mcp-optimizer": {
-      "pushed_at": "2026-12-22T18:59:20Z",
-      "commits": 13
-    },
-    "kdp-spine-calculator": {
-      "pushed_at": "2026-12-20T18:11:43Z",
-      "commits": 12
-    },
-    "eu-cbam-definitive-xml-mcp": {
-      "pushed_at": "2026-12-20T18:10:32Z",
-      "commits": 9
-    },
-    "eu-ppwr-box-empty-space-mcp": {
-      "pushed_at": "2026-12-20T18:09:11Z",
-      "commits": 6
-    },
-    "eu-dora-roi-xbrl-csv-validator-mcp": {
-      "pushed_at": "2026-12-20T04:33:42Z",
-      "commits": 7
-    },
-    "eu-trade-preflight-api": {
-      "pushed_at": "2026-12-20T03:56:16Z",
-      "commits": 12
-    },
-    "openapi-mcp-minifier-ide": {
-      "pushed_at": "2026-12-19T07:35:59Z",
-      "commits": 3
-    },
-    "hippo-bridge": {
-      "pushed_at": "2026-12-18T04:27:05Z",
-      "commits": 10
-    },
-    "okx-trading-bot": {
-      "pushed_at": "2026-12-18T03:25:32Z",
-      "commits": 444
-    },
-    "pci-dss-script-inventory-mcp": {
-      "pushed_at": "2026-12-18T02:29:04Z",
-      "commits": 6
-    },
-    "actions-cicd-security-cost-mcp": {
-      "pushed_at": "2026-12-18T01:04:32Z",
-      "commits": 4
-    },
-    "supabase-postgres-rls-linter-mcp": {
-      "pushed_at": "2026-12-18T01:04:29Z",
-      "commits": 4
-    },
-    "eu-data-act-portability-mcp": {
-      "pushed_at": "2026-12-17T23:59:30Z",
-      "commits": 4
-    },
-    "eu-cra-sbom-enisa-mcp": {
-      "pushed_at": "2026-12-17T23:59:15Z",
-      "commits": 1
-    },
-    "slopsquat-cicd-guard": {
-      "pushed_at": "2026-12-17T23:26:44Z",
-      "commits": 1
-    },
-    "etsy-kdp-pod-toolkit": {
-      "pushed_at": "2026-12-17T20:26:50Z",
-      "commits": 11
-    },
-    "neon-red-moon": {
-      "pushed_at": "2026-12-17T19:00:05Z",
-      "commits": 106
-    },
-    "wxgame-chaiban-ningluosi": {
-      "pushed_at": "2026-12-17T12:23:29Z",
-      "commits": 22
-    },
-    "bottlesort": {
-      "pushed_at": "2026-12-17T12:23:25Z",
-      "commits": 55
     }
   }
 }
